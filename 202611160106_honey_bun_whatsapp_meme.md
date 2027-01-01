@@ -2,6 +2,7 @@
 title: Honey Bun WhatsApp Meme
 permalink: /202611160106_honey_bun_whatsapp_meme/
 tags: [Everyday Humor, Video Essay Culture]
+archived: true
 ---
 
 # Honey Bun WhatsApp Meme
