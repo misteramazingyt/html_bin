@@ -2,6 +2,7 @@
 title: Land and Yarvin Deleuzian Anarchists Meme
 permalink: /202611160037_land_and_yarvin_deleuzian_anarchists_meme/
 tags: [Philosophy, Irony, Political Discourse, Video Essay Culture]
+archived: true
 ---
 
 # Land and Yarvin Deleuzian Anarchists Meme
