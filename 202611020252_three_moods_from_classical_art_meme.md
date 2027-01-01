@@ -2,6 +2,7 @@
 title: Three Moods From Classical Art Meme
 permalink: /202611020252_three_moods_from_classical_art_meme/
 tags: [Everyday Humor, Memetic Knowledge, Social Media, Art History Meme]
+archived: true
 ---
 
 # Three Moods From Classical Art Meme
