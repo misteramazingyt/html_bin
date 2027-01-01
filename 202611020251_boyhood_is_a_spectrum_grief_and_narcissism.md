@@ -2,6 +2,7 @@
 title: Boyhood Is A Spectrum Grief And Narcissism
 permalink: /202611020251_boyhood_is_a_spectrum_grief_and_narcissism/
 tags: [Conceptual Diagram, Narcissus Myth, Academic Humor, Existentialism]
+archived: true
 ---
 
 # Boyhood Is A Spectrum Grief And Narcissism
