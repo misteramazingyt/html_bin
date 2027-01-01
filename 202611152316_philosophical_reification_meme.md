@@ -2,6 +2,7 @@
 title: Philosophical Reification Meme
 permalink: /202611152316_philosophical_reification_meme/
 tags: [Philosophy, Irony, Metaphysical Concepts, Academic Humor]
+archived: true
 ---
 
 # Philosophical Reification Meme
