@@ -2,6 +2,7 @@
 title: Max Stirner Philosophy Video Essay Frames
 permalink: /202611160038_max_stirner_philosophy_video_essay_frames/
 tags: [Philosophy, Conceptual Explanation, Intellectual History, Video Essay Culture]
+archived: true
 ---
 
 # Max Stirner Philosophy Video Essay Frames
